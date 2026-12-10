@@ -47,6 +47,34 @@
     {
       "platform": "curseforge",
       "project_id": "876181"
+    },
+    {
+      "platform": "modrinth",
+      "project_id": "stackable-elytra-trims"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "484835"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "1579065"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "1019665"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "1719361"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "1719328"
+    },
+    {
+      "platform": "curseforge",
+      "project_id": "1754149"
     }
   ],
   "badge": {
