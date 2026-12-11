@@ -6,7 +6,6 @@ I'm a developer that primarily deals with Java and Minecraft mods.
 
 ## GitHub stats
 <p>
-  <img src="https://raw.githubusercontent.com/TheOriginalGolem/.github/main/stats.svg" alt="GitHub stats" height="210"/>
-  <img src="https://raw.githubusercontent.com/TheOriginalGolem/.github/main/top-langs.svg" alt="Most used languages" height="210"/>
+  <img src="https://raw.githubusercontent.com/TheOriginalGolem/.github/main/stats.svg" alt="GitHub stats" width="49%"/>
+  <img src="https://raw.githubusercontent.com/TheOriginalGolem/.github/main/top-langs.svg" alt="Most used languages" width="49%"/>
 </p>
-<img src="https://streak-stats.demolab.com?user=TheOriginalGolem" alt="GitHub streak"/>

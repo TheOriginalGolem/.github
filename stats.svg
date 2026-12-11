@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="238" viewBox="0 0 400 238">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
 <style>
   .card { fill: #ffffff; stroke: #d0d7de; }
-  .title { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #0969da; }
-  .label { font: 400 14px 'Segoe UI', Ubuntu, sans-serif; fill: #1f2328; }
-  .value { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #1f2328; }
+  .title { font: 600 18px 'Segoe UI', -apple-system, Ubuntu, Helvetica, sans-serif; fill: #0969da; }
+  .label { font: 400 14px 'Segoe UI', -apple-system, Ubuntu, Helvetica, sans-serif; fill: #59636e; }
+  .value { font: 600 14px 'Segoe UI', -apple-system, Ubuntu, Helvetica, sans-serif; fill: #1f2328; }
+  .icon { stroke: #59636e; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .icon-fill { fill: #59636e; }
   .bar-bg { fill: #eaeef2; }
   @media (prefers-color-scheme: dark) {
     .card { fill: #0d1117; stroke: #30363d; }
     .title { fill: #58a6ff; }
-    .label, .value { fill: #e6edf3; }
+    .label { fill: #9198a1; }
+    .value { fill: #f0f6fc; }
+    .icon { stroke: #9198a1; }
+    .icon-fill { fill: #9198a1; }
     .bar-bg { fill: #21262d; }
   }
 </style>
-<rect class="card" x="0.5" y="0.5" rx="6" width="399" height="237"/><text class="title" x="25" y="32">Golem&#x27;s GitHub Stats</text><text class="label" x="25" y="60">Total Stars:</text><text class="value" x="375" y="60" text-anchor="end">37</text><text class="label" x="25" y="88">Commits (last year):</text><text class="value" x="375" y="88" text-anchor="end">648</text><text class="label" x="25" y="116">Total PRs:</text><text class="value" x="375" y="116" text-anchor="end">30</text><text class="label" x="25" y="144">Public Repos:</text><text class="value" x="375" y="144" text-anchor="end">6</text><text class="label" x="25" y="172">Contributed To:</text><text class="value" x="375" y="172" text-anchor="end">18</text><text class="label" x="25" y="200">Followers:</text><text class="value" x="375" y="200" text-anchor="end">10</text></svg>
+<rect class="card" x="0.5" y="0.5" rx="8" width="419" height="199"/><text class="title" x="24" y="38">Golem&#x27;s GitHub Stats</text><g transform="translate(24 62)"><path class="icon-fill" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></g><text class="label" x="50" y="74">Total Stars</text><text class="value" x="396" y="74" text-anchor="end">37</text><g transform="translate(24 89)"><g class="icon"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g></g><text class="label" x="50" y="101">Commits (last year)</text><text class="value" x="396" y="101" text-anchor="end">649</text><g transform="translate(24 116)"><g class="icon"><circle cx="4" cy="3.5" r="2"/><circle cx="4" cy="12.5" r="2"/><circle cx="12" cy="12.5" r="2"/><path d="M4 5.5v5M12 10.5V6.5a3 3 0 0 0-3-3H7M8.5 2 7 3.5 8.5 5"/></g></g><text class="label" x="50" y="128">Pull Requests</text><text class="value" x="396" y="128" text-anchor="end">30</text><g transform="translate(24 143)"><g class="icon"><path d="M3 13.5V3a1.5 1.5 0 0 1 1.5-1.5H13v10H4.5A1.5 1.5 0 0 0 3 13a1.5 1.5 0 0 0 1.5 1.5H13"/></g></g><text class="label" x="50" y="155">Public Repos</text><text class="value" x="396" y="155" text-anchor="end">6</text><g transform="translate(24 170)"><g class="icon"><circle cx="8" cy="8" r="6.25"/><path d="M8 5v6M5 8h6"/></g></g><text class="label" x="50" y="182">Contributed To</text><text class="value" x="396" y="182" text-anchor="end">18</text></svg>
